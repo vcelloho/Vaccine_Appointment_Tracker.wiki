@@ -1,0 +1,2 @@
+### [Want a vaccination appointment? It helps to know a Python programmer](https://www.nbcnews.com/tech/security/want-vaccination-appointment-helps-know-python-programmer-rcna457) - NBC News
+Two things to note I'm not a computer scientist, I write scripts for scientific research. And my parents were frustrated they didn't give up but others did.
