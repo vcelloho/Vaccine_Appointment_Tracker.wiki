@@ -1,2 +1,5 @@
 ### [Want a vaccination appointment? It helps to know a Python programmer](https://www.nbcnews.com/tech/security/want-vaccination-appointment-helps-know-python-programmer-rcna457) - NBC News
 Two things to note I'm not a computer scientist, I write scripts for scientific research. And my parents were frustrated they didn't give up but others did.
+
+### [Struggling to find a COVID vaccine appointment? This Amherst native invented an easy way to help Western Mass. residents](https://www.masslive.com/coronavirus/2021/04/struggling-to-find-a-covid-vaccine-appointment-this-amherst-native-invented-an-easy-way-to-help-western-mass-residents.html) - The Republican
+Coverage from the local Springfield Newspaper
