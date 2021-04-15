@@ -3,3 +3,5 @@ Two things to note I'm not a computer scientist, I write scripts for scientific 
 
 ### [Struggling to find a COVID vaccine appointment? This Amherst native invented an easy way to help Western Mass. residents](https://www.masslive.com/coronavirus/2021/04/struggling-to-find-a-covid-vaccine-appointment-this-amherst-native-invented-an-easy-way-to-help-western-mass-residents.html) - The Republican
 Coverage from the local Springfield newspaper.
+
+###[Vaccine eligibility expands Monday to all Massachusetts adults. Here’s how to best position yourself for an appointment.](https://www.boston.com/news/coronavirus/2021/04/15/massachusetts-covid-vaccine-appointments-booking-tips) - Boston Globe
